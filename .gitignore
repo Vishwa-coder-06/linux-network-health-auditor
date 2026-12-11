@@ -1,0 +1,15 @@
+#Generated reports
+reports/*
+!reports/.gitkeep
+
+#Generated logs
+logs/*
+!logs/.gitkeep
+
+#Local configuration overrides
+config/local.conf
+
+#Temporary files
+*.tmp
+*.swp
+
